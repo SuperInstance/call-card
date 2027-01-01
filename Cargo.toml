@@ -1,0 +1,21 @@
+[package]
+name = "call-card"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Match documented calls in docs/agents.md to source. A documented call absent from source refuses."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/call-card"
+homepage = "https://github.com/SuperInstance/call-card"
+keywords = ["agents", "docs", "call"]
+categories = ["development-tools"]
+
+[lib]
+name = "call_card"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
