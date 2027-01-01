@@ -50,7 +50,11 @@ impl fmt::Display for CardError {
             CardError::EmptyCallSection => write!(f, "Call section names no call"),
             CardError::Unreadable { path } => write!(f, "unreadable {path}"),
             CardError::DocumentedCallAbsent { names } => {
-                write!(f, "documented call absent from source: {}", names.join(", "))
+                write!(
+                    f,
+                    "documented call absent from source: {}",
+                    names.join(", ")
+                )
             }
         }
     }
